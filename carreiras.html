@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carreiras e Profissões - VocaçãoJovem</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1><a href="index.html">VocaçãoJovem</a></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Início</a></li>
+                <li><a href="teste-vocacional.html" class="nav-link">Teste Vocacional</a></li>
+                <li><a href="carreiras.html" class="nav-link active">Carreiras</a></li>
+                <li><a href="autoconhecimento.html" class="nav-link">Autoconhecimento</a></li>
+                <li><a href="recursos.html" class="nav-link">Recursos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="carreiras-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Explore Carreiras e Profissões</h1>
+                <p>Descubra detalhes sobre diferentes profissões, mercado de trabalho e requisitos para cada carreira.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filtros -->
+    <section class="filtros-section">
+        <div class="container">
+            <div class="filtros-container">
+                <h3>Filtrar por:</h3>
+                <div class="filtros-grid">
+                    <div class="filtro-grupo">
+                        <label for="filtro-area">Área:</label>
+                        <select id="filtro-area">
+                            <option value="">Todas as áreas</option>
+                            <option value="Exatas">Exatas</option>
+                            <option value="Humanas">Humanas</option>
+                            <option value="Biológicas">Biológicas</option>
+                            <option value="Saúde">Saúde</option>
+                            <option value="Criativa">Criativa</option>
+                            <option value="Tecnologia">Tecnologia</option>
+                            <option value="Negócios">Negócios</option>
+                            <option value="Comunicação">Comunicação</option>
+                            <option value="Artística">Artística</option>
+                        </select>
+                    </div>
+                    <div class="filtro-grupo">
+                        <label for="filtro-busca">Buscar:</label>
+                        <input type="text" id="filtro-busca" placeholder="Digite o nome da profissão...">
+                    </div>
+                    <button id="limpar-filtros" class="btn btn-secondary">Limpar Filtros</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lista de Carreiras -->
+    <section class="carreiras-lista-section">
+        <div class="container">
+            <div id="carreiras-grid" class="carreiras-grid">
+                <!-- Carreiras serão carregadas via JavaScript -->
+            </div>
+            
+            <div id="loading" class="loading" style="display: none;">
+                <p>Carregando carreiras...</p>
+            </div>
+            
+            <div id="no-results" class="no-results" style="display: none;">
+                <h3>Nenhuma carreira encontrada</h3>
+                <p>Tente ajustar os filtros ou fazer uma nova busca.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal de Detalhes -->
+    <div id="modal-carreira" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div id="modal-body">
+                <!-- Conteúdo será carregado via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="cta-carreiras">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ainda não sabe qual carreira escolher?</h2>
+                <p>Faça nosso teste vocacional e descubra profissões compatíveis com seu perfil.</p>
+                <a href="teste-vocacional.html" class="btn btn-primary btn-large">Fazer Teste Vocacional</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>VocaçãoJovem</h3>
+                    <p>Ajudando jovens a descobrir suas vocações profissionais através da ciência e tecnologia.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Úteis</h4>
+                    <ul>
+                        <li><a href="teste-vocacional.html">Teste Vocacional</a></li>
+                        <li><a href="carreiras.html">Carreiras</a></li>
+                        <li><a href="autoconhecimento.html">Autoconhecimento</a></li>
+                        <li><a href="recursos.html">Recursos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Sobre o Teste</h4>
+                    <ul>
+                        <li><a href="index.html#sobre">Como Funciona</a></li>
+                        <li><a href="index.html#sobre">Base Científica</a></li>
+                        <li><a href="index.html#sobre">Inteligências Múltiplas</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 VocaçãoJovem. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/carreiras.js"></script>
+
+    <style>
+        /* Estilos específicos para a página de carreiras */
+        .carreiras-hero {
+            padding: 120px 0 60px;
+            background: linear-gradient(135deg, #F8FAFC 0%, #E2E8F0 100%);
+            text-align: center;
+        }
+        
+        .carreiras-hero h1 {
+            font-size: 2.5rem;
+            color: #1F2937;
+            margin-bottom: 1rem;
+        }
+        
+        .carreiras-hero p {
+            font-size: 1.1rem;
+            color: #6B7280;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .filtros-section {
+            padding: 40px 0;
+            background: white;
+            border-bottom: 1px solid #E5E7EB;
+        }
+        
+        .filtros-container h3 {
+            margin-bottom: 1.5rem;
+            color: #1F2937;
+        }
+        
+        .filtros-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            align-items: end;
+        }
+        
+        .filtro-grupo {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .filtro-grupo label {
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: #374151;
+        }
+        
+        .filtro-grupo select,
+        .filtro-grupo input {
+            padding: 0.75rem;
+            border: 2px solid #E5E7EB;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+        
+        .filtro-grupo select:focus,
+        .filtro-grupo input:focus {
+            outline: none;
+            border-color: #6366F1;
+        }
+        
+        .carreiras-lista-section {
+            padding: 60px 0;
+        }
+        
+        .carreiras-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+        
+        .carreira-card {
+            background: white;
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .carreira-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .carreira-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+        }
+        
+        .carreira-nome {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #1F2937;
+            margin-bottom: 0.25rem;
+        }
+        
+        .carreira-area {
+            background: linear-gradient(135deg, #6366F1, #8B5CF6);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        
+        .carreira-descricao {
+            color: #6B7280;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+        
+        .carreira-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .info-item {
+            text-align: center;
+            padding: 0.75rem;
+            background: #F8FAFC;
+            border-radius: 8px;
+        }
+        
+        .info-label {
+            font-size: 0.85rem;
+            color: #6B7280;
+            margin-bottom: 0.25rem;
+        }
+        
+        .info-value {
+            font-weight: 600;
+            color: #1F2937;
+        }
+        
+        .carreira-habilidades {
+            margin-bottom: 1.5rem;
+        }
+        
+        .habilidades-lista {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        
+        .habilidade-tag {
+            background: #E0E7FF;
+            color: #6366F1;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        
+        .carreira-actions {
+            text-align: center;
+        }
+        
+        .btn-detalhes {
+            background: transparent;
+            color: #6366F1;
+            border: 2px solid #6366F1;
+            padding: 0.5rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-detalhes:hover {
+            background: #6366F1;
+            color: white;
+        }
+        
+        .loading, .no-results {
+            text-align: center;
+            padding: 3rem;
+            color: #6B7280;
+        }
+        
+        .cta-carreiras {
+            background: linear-gradient(135deg, #6366F1, #8B5CF6);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .cta-carreiras h2 {
+            color: white;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .cta-carreiras p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+        
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px);
+        }
+        
+        .modal-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 0;
+            border-radius: 16px;
+            width: 90%;
+            max-width: 700px;
+            max-height: 80vh;
+            overflow-y: auto;
+            position: relative;
+        }
+        
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1.5rem;
+            font-size: 2rem;
+            font-weight: bold;
+            cursor: pointer;
+            color: #6B7280;
+            z-index: 1001;
+        }
+        
+        .modal-close:hover {
+            color: #1F2937;
+        }
+        
+        @media (max-width: 768px) {
+            .carreiras-hero h1 {
+                font-size: 2rem;
+            }
+            
+            .filtros-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .carreiras-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .carreira-info {
+                grid-template-columns: 1fr;
+            }
+            
+            .modal-content {
+                width: 95%;
+                margin: 10% auto;
+            }
+        }
+    </style>
+</body>
+</html>
+

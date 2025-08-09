@@ -1,0 +1,165 @@
+{
+  "perguntas": [
+    {
+      "id": 1,
+      "texto": "Gosto de ler livros, revistas e jornais",
+      "inteligencia": "linguistica"
+    },
+    {
+      "id": 2,
+      "texto": "Tenho facilidade para explicar ideias complexas de forma simples",
+      "inteligencia": "linguistica"
+    },
+    {
+      "id": 3,
+      "texto": "Gosto de escrever textos, histórias ou poemas",
+      "inteligencia": "linguistica"
+    },
+    {
+      "id": 4,
+      "texto": "Tenho facilidade com números e cálculos matemáticos",
+      "inteligencia": "logico_matematica"
+    },
+    {
+      "id": 5,
+      "texto": "Gosto de resolver problemas lógicos e quebra-cabeças",
+      "inteligencia": "logico_matematica"
+    },
+    {
+      "id": 6,
+      "texto": "Consigo identificar padrões e sequências facilmente",
+      "inteligencia": "logico_matematica"
+    },
+    {
+      "id": 7,
+      "texto": "Tenho facilidade para me orientar no espaço",
+      "inteligencia": "espacial"
+    },
+    {
+      "id": 8,
+      "texto": "Gosto de desenhar, pintar ou criar arte visual",
+      "inteligencia": "espacial"
+    },
+    {
+      "id": 9,
+      "texto": "Consigo visualizar objetos em três dimensões mentalmente",
+      "inteligencia": "espacial"
+    },
+    {
+      "id": 10,
+      "texto": "Tenho facilidade para cantar ou tocar instrumentos",
+      "inteligencia": "musical"
+    },
+    {
+      "id": 11,
+      "texto": "Consigo identificar diferentes ritmos e melodias",
+      "inteligencia": "musical"
+    },
+    {
+      "id": 12,
+      "texto": "A música me ajuda a relaxar e me concentrar",
+      "inteligencia": "musical"
+    },
+    {
+      "id": 13,
+      "texto": "Gosto de atividades físicas e esportes",
+      "inteligencia": "corporal_cinestesica"
+    },
+    {
+      "id": 14,
+      "texto": "Tenho boa coordenação motora e equilíbrio",
+      "inteligencia": "corporal_cinestesica"
+    },
+    {
+      "id": 15,
+      "texto": "Prefiro aprender fazendo e praticando",
+      "inteligencia": "corporal_cinestesica"
+    },
+    {
+      "id": 16,
+      "texto": "Tenho facilidade para fazer amigos e me relacionar",
+      "inteligencia": "interpessoal"
+    },
+    {
+      "id": 17,
+      "texto": "Gosto de trabalhar em equipe e colaborar",
+      "inteligencia": "interpessoal"
+    },
+    {
+      "id": 18,
+      "texto": "Consigo perceber as emoções das outras pessoas",
+      "inteligencia": "interpessoal"
+    },
+    {
+      "id": 19,
+      "texto": "Gosto de momentos de reflexão e autoconhecimento",
+      "inteligencia": "intrapessoal"
+    },
+    {
+      "id": 20,
+      "texto": "Tenho clareza sobre meus sentimentos e emoções",
+      "inteligencia": "intrapessoal"
+    },
+    {
+      "id": 21,
+      "texto": "Prefiro trabalhar sozinho(a) em alguns projetos",
+      "inteligencia": "intrapessoal"
+    },
+    {
+      "id": 22,
+      "texto": "Tenho interesse por plantas, animais e natureza",
+      "inteligencia": "naturalista"
+    },
+    {
+      "id": 23,
+      "texto": "Gosto de atividades ao ar livre e contato com a natureza",
+      "inteligencia": "naturalista"
+    },
+    {
+      "id": 24,
+      "texto": "Consigo identificar diferentes espécies de plantas ou animais",
+      "inteligencia": "naturalista"
+    },
+    {
+      "id": 25,
+      "texto": "Gosto de debater questões filosóficas e existenciais",
+      "inteligencia": "existencial"
+    },
+    {
+      "id": 26,
+      "texto": "Tenho interesse em compreender o sentido da vida",
+      "inteligencia": "existencial"
+    },
+    {
+      "id": 27,
+      "texto": "Reflito sobre questões éticas e morais",
+      "inteligencia": "existencial"
+    },
+    {
+      "id": 28,
+      "texto": "Tenho facilidade para memorizar informações",
+      "inteligencia": "linguistica"
+    },
+    {
+      "id": 29,
+      "texto": "Gosto de analisar dados e estatísticas",
+      "inteligencia": "logico_matematica"
+    },
+    {
+      "id": 30,
+      "texto": "Tenho interesse por design e arquitetura",
+      "inteligencia": "espacial"
+    },
+    {
+      "id": 31,
+      "texto": "Gosto de dançar e me expressar através do movimento",
+      "inteligencia": "corporal_cinestesica"
+    },
+    {
+      "id": 32,
+      "texto": "Me preocupo com questões ambientais e sustentabilidade",
+      "inteligencia": "naturalista"
+    }
+  ]
+}
+

@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autoconhecimento - VocaçãoJovem</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1><a href="index.html">VocaçãoJovem</a></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Início</a></li>
+                <li><a href="teste-vocacional.html" class="nav-link">Teste Vocacional</a></li>
+                <li><a href="carreiras.html" class="nav-link">Carreiras</a></li>
+                <li><a href="autoconhecimento.html" class="nav-link active">Autoconhecimento</a></li>
+                <li><a href="recursos.html" class="nav-link">Recursos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="autoconhecimento-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Jornada de Autoconhecimento</h1>
+                <p>Descubra seus valores, interesses e personalidade através de exercícios práticos e reflexões guiadas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exercícios de Autoconhecimento -->
+    <section class="exercicios-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Exercícios Práticos</h2>
+                <p>Atividades interativas para você se conhecer melhor</p>
+            </div>
+            
+            <div class="exercicios-grid">
+                <div class="exercicio-card" data-exercicio="valores">
+                    <div class="exercicio-icon">
+                        <img src="images/icon-autoconhecimento.png" alt="Valores">
+                    </div>
+                    <h3>Descobrindo seus Valores</h3>
+                    <p>Identifique o que é mais importante para você na vida pessoal e profissional.</p>
+                    <button class="btn btn-primary">Começar Exercício</button>
+                </div>
+                
+                <div class="exercicio-card" data-exercicio="interesses">
+                    <div class="exercicio-icon">
+                        <img src="images/icon-teste.png" alt="Interesses">
+                    </div>
+                    <h3>Mapeando seus Interesses</h3>
+                    <p>Explore suas áreas de interesse e como elas se relacionam com diferentes carreiras.</p>
+                    <button class="btn btn-primary">Começar Exercício</button>
+                </div>
+                
+                <div class="exercicio-card" data-exercicio="personalidade">
+                    <div class="exercicio-icon">
+                        <img src="images/icon-carreiras.png" alt="Personalidade">
+                    </div>
+                    <h3>Perfil de Personalidade</h3>
+                    <p>Compreenda seu estilo de personalidade e como ele influencia suas escolhas profissionais.</p>
+                    <button class="btn btn-primary">Começar Exercício</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artigos Educativos -->
+    <section class="artigos-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Artigos sobre Desenvolvimento Pessoal</h2>
+                <p>Conteúdo educativo para apoiar sua jornada de autoconhecimento</p>
+            </div>
+            
+            <div class="artigos-grid">
+                <article class="artigo-card">
+                    <div class="artigo-image">
+                        <img src="images/jovens-carreira.jpg" alt="Inteligências Múltiplas">
+                    </div>
+                    <div class="artigo-content">
+                        <h3>Entendendo as Inteligências Múltiplas</h3>
+                        <p>Descubra como a teoria de Howard Gardner pode ajudar você a identificar seus talentos únicos.</p>
+                        <a href="#" class="artigo-link">Ler artigo</a>
+                    </div>
+                </article>
+                
+                <article class="artigo-card">
+                    <div class="artigo-image">
+                        <img src="images/orientacao-vocacional.jpg" alt="Escolha Profissional">
+                    </div>
+                    <div class="artigo-content">
+                        <h3>Como Tomar Decisões Profissionais</h3>
+                        <p>Estratégias práticas para fazer escolhas conscientes sobre sua carreira e futuro.</p>
+                        <a href="#" class="artigo-link">Ler artigo</a>
+                    </div>
+                </article>
+                
+                <article class="artigo-card">
+                    <div class="artigo-image">
+                        <img src="images/profissoes-diversas.jpg" alt="Mercado de Trabalho">
+                    </div>
+                    <div class="artigo-content">
+                        <h3>O Futuro do Mercado de Trabalho</h3>
+                        <p>Tendências e transformações que estão moldando as profissões do futuro.</p>
+                        <a href="#" class="artigo-link">Ler artigo</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal de Exercício -->
+    <div id="modal-exercicio" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div id="exercicio-content">
+                <!-- Conteúdo será carregado via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Dicas de Reflexão -->
+    <section class="reflexao-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Perguntas para Reflexão</h2>
+                <p>Questões importantes para pensar sobre seu futuro profissional</p>
+            </div>
+            
+            <div class="reflexao-cards">
+                <div class="reflexao-card">
+                    <h3>Sobre seus Sonhos</h3>
+                    <ul>
+                        <li>O que você sonhava ser quando criança?</li>
+                        <li>Que tipo de impacto você quer causar no mundo?</li>
+                        <li>Como você se imagina daqui a 10 anos?</li>
+                    </ul>
+                </div>
+                
+                <div class="reflexao-card">
+                    <h3>Sobre suas Habilidades</h3>
+                    <ul>
+                        <li>Em que atividades você se destaca naturalmente?</li>
+                        <li>O que as pessoas costumam elogiar em você?</li>
+                        <li>Que habilidades você gostaria de desenvolver?</li>
+                    </ul>
+                </div>
+                
+                <div class="reflexao-card">
+                    <h3>Sobre seu Estilo de Vida</h3>
+                    <ul>
+                        <li>Você prefere trabalhar sozinho ou em equipe?</li>
+                        <li>Que tipo de ambiente de trabalho te motiva?</li>
+                        <li>Como você equilibra trabalho e vida pessoal?</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-autoconhecimento">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Pronto para descobrir sua vocação?</h2>
+                <p>Combine o autoconhecimento com nosso teste científico para encontrar a carreira ideal.</p>
+                <a href="teste-vocacional.html" class="btn btn-primary btn-large">Fazer Teste Vocacional</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>VocaçãoJovem</h3>
+                    <p>Ajudando jovens a descobrir suas vocações profissionais através da ciência e tecnologia.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Úteis</h4>
+                    <ul>
+                        <li><a href="teste-vocacional.html">Teste Vocacional</a></li>
+                        <li><a href="carreiras.html">Carreiras</a></li>
+                        <li><a href="autoconhecimento.html">Autoconhecimento</a></li>
+                        <li><a href="recursos.html">Recursos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Sobre o Teste</h4>
+                    <ul>
+                        <li><a href="index.html#sobre">Como Funciona</a></li>
+                        <li><a href="index.html#sobre">Base Científica</a></li>
+                        <li><a href="index.html#sobre">Inteligências Múltiplas</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 VocaçãoJovem. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/autoconhecimento.js"></script>
+
+    <style>
+        /* Estilos específicos para a página de autoconhecimento */
+        .autoconhecimento-hero {
+            padding: 120px 0 60px;
+            background: linear-gradient(135deg, #F8FAFC 0%, #E2E8F0 100%);
+            text-align: center;
+        }
+        
+        .autoconhecimento-hero h1 {
+            font-size: 2.5rem;
+            color: #1F2937;
+            margin-bottom: 1rem;
+        }
+        
+        .autoconhecimento-hero p {
+            font-size: 1.1rem;
+            color: #6B7280;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .exercicios-section {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .exercicios-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .exercicio-card {
+            background: #F8FAFC;
+            padding: 2rem;
+            border-radius: 16px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .exercicio-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .exercicio-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1.5rem;
+            background: linear-gradient(135deg, #6366F1, #8B5CF6);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .exercicio-icon img {
+            width: 40px;
+            height: 40px;
+            filter: brightness(0) invert(1);
+        }
+        
+        .exercicio-card h3 {
+            color: #1F2937;
+            margin-bottom: 1rem;
+        }
+        
+        .exercicio-card p {
+            color: #6B7280;
+            margin-bottom: 1.5rem;
+        }
+        
+        .artigos-section {
+            padding: 80px 0;
+            background: #F8FAFC;
+        }
+        
+        .artigos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+        
+        .artigo-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .artigo-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .artigo-image {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .artigo-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .artigo-content {
+            padding: 1.5rem;
+        }
+        
+        .artigo-content h3 {
+            color: #1F2937;
+            margin-bottom: 1rem;
+        }
+        
+        .artigo-content p {
+            color: #6B7280;
+            margin-bottom: 1.5rem;
+        }
+        
+        .artigo-link {
+            color: #6366F1;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .artigo-link:hover {
+            color: #4F46E5;
+        }
+        
+        .reflexao-section {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .reflexao-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .reflexao-card {
+            background: linear-gradient(135deg, #6366F1, #8B5CF6);
+            color: white;
+            padding: 2rem;
+            border-radius: 16px;
+        }
+        
+        .reflexao-card h3 {
+            color: white;
+            margin-bottom: 1.5rem;
+        }
+        
+        .reflexao-card ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .reflexao-card li {
+            margin-bottom: 1rem;
+            padding-left: 1.5rem;
+            position: relative;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .reflexao-card li:before {
+            content: "•";
+            color: #F59E0B;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        .cta-autoconhecimento {
+            background: linear-gradient(135deg, #1F2937, #374151);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .cta-autoconhecimento h2 {
+            color: white;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .cta-autoconhecimento p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+        
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px);
+        }
+        
+        .modal-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 0;
+            border-radius: 16px;
+            width: 90%;
+            max-width: 800px;
+            max-height: 80vh;
+            overflow-y: auto;
+            position: relative;
+        }
+        
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1.5rem;
+            font-size: 2rem;
+            font-weight: bold;
+            cursor: pointer;
+            color: #6B7280;
+            z-index: 1001;
+        }
+        
+        .modal-close:hover {
+            color: #1F2937;
+        }
+        
+        @media (max-width: 768px) {
+            .autoconhecimento-hero h1 {
+                font-size: 2rem;
+            }
+            
+            .exercicios-grid,
+            .artigos-grid,
+            .reflexao-cards {
+                grid-template-columns: 1fr;
+            }
+            
+            .modal-content {
+                width: 95%;
+                margin: 10% auto;
+            }
+        }
+    </style>
+</body>
+</html>
+

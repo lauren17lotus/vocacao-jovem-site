@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste Vocacional - VocaçãoJovem</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/teste.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1><a href="index.html">VocaçãoJovem</a></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Início</a></li>
+                <li><a href="teste-vocacional.html" class="nav-link active">Teste Vocacional</a></li>
+                <li><a href="carreiras.html" class="nav-link">Carreiras</a></li>
+                <li><a href="autoconhecimento.html" class="nav-link">Autoconhecimento</a></li>
+                <li><a href="recursos.html" class="nav-link">Recursos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Teste Container -->
+    <div class="teste-container">
+        <!-- Introdução -->
+        <div id="introducao" class="teste-section active">
+            <div class="container">
+                <div class="intro-content">
+                    <h1>Teste Vocacional</h1>
+                    <p class="intro-subtitle">Descubra suas inteligências múltiplas e encontre carreiras compatíveis com seu perfil</p>
+                    
+                    <div class="intro-info">
+                        <div class="info-card">
+                            <h3>Como funciona?</h3>
+                            <p>Nosso teste é baseado na Teoria das Inteligências Múltiplas de Howard Gardner. Você responderá 32 perguntas que avaliam 8 tipos diferentes de inteligência.</p>
+                        </div>
+                        
+                        <div class="info-card">
+                            <h3>Tempo estimado</h3>
+                            <p>O teste leva aproximadamente 10-15 minutos para ser concluído. Responda com honestidade para obter resultados mais precisos.</p>
+                        </div>
+                        
+                        <div class="info-card">
+                            <h3>Seus resultados</h3>
+                            <p>Ao final, você receberá um perfil detalhado com suas principais inteligências e uma lista de carreiras compatíveis.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="intro-actions">
+                        <button id="iniciar-teste" class="btn btn-primary btn-large">Iniciar Teste</button>
+                        <a href="index.html" class="btn btn-secondary">Voltar ao Início</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Questionário -->
+        <div id="questionario" class="teste-section">
+            <div class="container">
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                    <span id="progress-text" class="progress-text">Pergunta 1 de 32</span>
+                </div>
+                
+                <div class="questao-container">
+                    <div class="questao-numero">
+                        <span id="numero-questao">1</span>
+                    </div>
+                    
+                    <div class="questao-content">
+                        <h2 id="texto-questao">Carregando pergunta...</h2>
+                        
+                        <div class="opcoes-container">
+                            <div class="opcao" data-valor="1">
+                                <input type="radio" name="resposta" value="1" id="opcao1">
+                                <label for="opcao1">Discordo totalmente</label>
+                            </div>
+                            <div class="opcao" data-valor="2">
+                                <input type="radio" name="resposta" value="2" id="opcao2">
+                                <label for="opcao2">Discordo parcialmente</label>
+                            </div>
+                            <div class="opcao" data-valor="3">
+                                <input type="radio" name="resposta" value="3" id="opcao3">
+                                <label for="opcao3">Concordo parcialmente</label>
+                            </div>
+                            <div class="opcao" data-valor="4">
+                                <input type="radio" name="resposta" value="4" id="opcao4">
+                                <label for="opcao4">Concordo totalmente</label>
+                            </div>
+                        </div>
+                        
+                        <div class="questao-actions">
+                            <button id="btn-anterior" class="btn btn-secondary" disabled>Anterior</button>
+                            <button id="btn-proximo" class="btn btn-primary" disabled>Próxima</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Resultados -->
+        <div id="resultados" class="teste-section">
+            <div class="container">
+                <div class="resultados-header">
+                    <h1>Seus Resultados</h1>
+                    <p>Baseado em suas respostas, identificamos seu perfil de inteligências múltiplas</p>
+                </div>
+                
+                <div class="resultados-content">
+                    <div class="perfil-container">
+                        <h2>Seu Perfil de Inteligências</h2>
+                        <div id="grafico-inteligencias" class="grafico-container">
+                            <!-- Gráfico será gerado via JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div class="inteligencias-detalhes">
+                        <h2>Suas Principais Inteligências</h2>
+                        <div id="lista-inteligencias" class="inteligencias-lista">
+                            <!-- Lista será gerada via JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div class="carreiras-sugeridas">
+                        <h2>Carreiras Compatíveis</h2>
+                        <div id="lista-carreiras" class="carreiras-lista">
+                            <!-- Carreiras serão geradas via JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div class="resultados-actions">
+                        <button id="btn-refazer" class="btn btn-secondary">Refazer Teste</button>
+                        <a href="carreiras.html" class="btn btn-primary">Explorar Carreiras</a>
+                        <button id="btn-compartilhar" class="btn btn-secondary">Compartilhar Resultado</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/teste-vocacional.js"></script>
+</body>
+</html>
+

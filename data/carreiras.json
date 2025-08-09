@@ -1,0 +1,125 @@
+{
+  "carreiras": [
+    {
+      "id": 1,
+      "nome": "Jornalismo",
+      "area": "Comunicação",
+      "descricao": "Profissional responsável por investigar, apurar e divulgar informações de interesse público através de diferentes meios de comunicação.",
+      "inteligencias": ["linguistica", "interpessoal"],
+      "habilidades": ["Comunicação", "Escrita", "Investigação", "Relacionamento interpessoal"],
+      "mercado": "Amplo, com oportunidades em jornais, revistas, TV, rádio, sites e mídias digitais",
+      "salario": "R$ 3.000 - R$ 8.000"
+    },
+    {
+      "id": 2,
+      "nome": "Engenharia",
+      "area": "Exatas",
+      "descricao": "Profissional que aplica conhecimentos científicos e matemáticos para resolver problemas práticos e desenvolver soluções tecnológicas.",
+      "inteligencias": ["logico_matematica", "espacial"],
+      "habilidades": ["Raciocínio lógico", "Matemática", "Física", "Resolução de problemas"],
+      "mercado": "Excelente, com alta demanda em diversos setores da economia",
+      "salario": "R$ 5.000 - R$ 15.000"
+    },
+    {
+      "id": 3,
+      "nome": "Medicina",
+      "area": "Saúde",
+      "descricao": "Profissional dedicado ao diagnóstico, tratamento e prevenção de doenças, promovendo a saúde e o bem-estar das pessoas.",
+      "inteligencias": ["logico_matematica", "interpessoal", "intrapessoal"],
+      "habilidades": ["Conhecimento científico", "Empatia", "Tomada de decisão", "Trabalho sob pressão"],
+      "mercado": "Excelente, com alta demanda e estabilidade profissional",
+      "salario": "R$ 8.000 - R$ 25.000"
+    },
+    {
+      "id": 4,
+      "nome": "Design Gráfico",
+      "area": "Criativa",
+      "descricao": "Profissional que cria soluções visuais para comunicar ideias e mensagens através de elementos gráficos, cores e tipografia.",
+      "inteligencias": ["espacial", "linguistica"],
+      "habilidades": ["Criatividade", "Software de design", "Comunicação visual", "Senso estético"],
+      "mercado": "Bom, com crescimento na área digital e marketing",
+      "salario": "R$ 2.500 - R$ 7.000"
+    },
+    {
+      "id": 5,
+      "nome": "Música",
+      "area": "Artística",
+      "descricao": "Profissional que se dedica à criação, interpretação, ensino ou produção musical em suas diversas formas e estilos.",
+      "inteligencias": ["musical", "intrapessoal"],
+      "habilidades": ["Talento musical", "Criatividade", "Disciplina", "Sensibilidade artística"],
+      "mercado": "Variável, com oportunidades em ensino, performance e produção",
+      "salario": "R$ 2.000 - R$ 10.000"
+    },
+    {
+      "id": 6,
+      "nome": "Educação Física",
+      "area": "Saúde",
+      "descricao": "Profissional que promove a atividade física, esporte e saúde, atuando em escolas, academias e centros esportivos.",
+      "inteligencias": ["corporal_cinestesica", "interpessoal"],
+      "habilidades": ["Conhecimento do corpo humano", "Liderança", "Motivação", "Planejamento de atividades"],
+      "mercado": "Bom, com crescimento na área de wellness e saúde preventiva",
+      "salario": "R$ 2.500 - R$ 6.000"
+    },
+    {
+      "id": 7,
+      "nome": "Psicologia",
+      "area": "Humanas",
+      "descricao": "Profissional que estuda o comportamento humano e oferece suporte para questões emocionais, mentais e comportamentais.",
+      "inteligencias": ["interpessoal", "intrapessoal"],
+      "habilidades": ["Empatia", "Escuta ativa", "Análise comportamental", "Comunicação"],
+      "mercado": "Bom, com crescente valorização da saúde mental",
+      "salario": "R$ 3.000 - R$ 8.000"
+    },
+    {
+      "id": 8,
+      "nome": "Biologia",
+      "area": "Biológicas",
+      "descricao": "Profissional que estuda os seres vivos e seus processos, atuando em pesquisa, ensino ou conservação ambiental.",
+      "inteligencias": ["naturalista", "logico_matematica"],
+      "habilidades": ["Observação", "Método científico", "Conhecimento da natureza", "Pesquisa"],
+      "mercado": "Bom, especialmente em áreas de biotecnologia e meio ambiente",
+      "salario": "R$ 3.000 - R$ 8.000"
+    },
+    {
+      "id": 9,
+      "nome": "Filosofia",
+      "area": "Humanas",
+      "descricao": "Profissional que se dedica ao estudo de questões fundamentais sobre existência, conhecimento, valores e razão.",
+      "inteligencias": ["existencial", "linguistica"],
+      "habilidades": ["Pensamento crítico", "Argumentação", "Reflexão", "Escrita acadêmica"],
+      "mercado": "Limitado, principalmente em ensino e pesquisa acadêmica",
+      "salario": "R$ 2.500 - R$ 6.000"
+    },
+    {
+      "id": 10,
+      "nome": "Administração",
+      "area": "Negócios",
+      "descricao": "Profissional que planeja, organiza e coordena recursos e processos para alcançar objetivos organizacionais.",
+      "inteligencias": ["logico_matematica", "interpessoal"],
+      "habilidades": ["Liderança", "Planejamento", "Gestão de pessoas", "Análise de dados"],
+      "mercado": "Excelente, com amplas oportunidades em diversos setores",
+      "salario": "R$ 3.500 - R$ 12.000"
+    },
+    {
+      "id": 11,
+      "nome": "Arquitetura",
+      "area": "Criativa",
+      "descricao": "Profissional que projeta e planeja espaços construídos, combinando funcionalidade, estética e sustentabilidade.",
+      "inteligencias": ["espacial", "logico_matematica"],
+      "habilidades": ["Visão espacial", "Criatividade", "Desenho técnico", "Conhecimento de materiais"],
+      "mercado": "Bom, com oportunidades em construção civil e urbanismo",
+      "salario": "R$ 4.000 - R$ 12.000"
+    },
+    {
+      "id": 12,
+      "nome": "Ciência da Computação",
+      "area": "Tecnologia",
+      "descricao": "Profissional que desenvolve software, sistemas e soluções tecnológicas para resolver problemas complexos.",
+      "inteligencias": ["logico_matematica", "intrapessoal"],
+      "habilidades": ["Programação", "Lógica", "Resolução de problemas", "Pensamento analítico"],
+      "mercado": "Excelente, com alta demanda e crescimento constante",
+      "salario": "R$ 5.000 - R$ 20.000"
+    }
+  ]
+}
+

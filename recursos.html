@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursos - VocaçãoJovem</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1><a href="index.html">VocaçãoJovem</a></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Início</a></li>
+                <li><a href="teste-vocacional.html" class="nav-link">Teste Vocacional</a></li>
+                <li><a href="carreiras.html" class="nav-link">Carreiras</a></li>
+                <li><a href="autoconhecimento.html" class="nav-link">Autoconhecimento</a></li>
+                <li><a href="recursos.html" class="nav-link active">Recursos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="recursos-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Recursos e Guias</h1>
+                <p>Informações completas sobre cursos, mercado de trabalho e dicas para sua jornada profissional.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guias Principais -->
+    <section class="guias-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Guias Completos</h2>
+                <p>Informações detalhadas para orientar suas decisões</p>
+            </div>
+            
+            <div class="guias-grid">
+                <div class="guia-card">
+                    <div class="guia-icon">
+                        <img src="images/icon-teste.png" alt="Cursos Superiores">
+                    </div>
+                    <h3>Guia de Cursos Superiores</h3>
+                    <p>Conheça os principais cursos de graduação disponíveis no Brasil, suas características e áreas de atuação.</p>
+                    <button class="btn btn-primary" onclick="mostrarGuia('cursos')">Ver Guia</button>
+                </div>
+                
+                <div class="guia-card">
+                    <div class="guia-icon">
+                        <img src="images/icon-carreiras.png" alt="Mercado de Trabalho">
+                    </div>
+                    <h3>Mercado de Trabalho</h3>
+                    <p>Tendências, perspectivas salariais e oportunidades nas diferentes áreas profissionais.</p>
+                    <button class="btn btn-primary" onclick="mostrarGuia('mercado')">Ver Guia</button>
+                </div>
+                
+                <div class="guia-card">
+                    <div class="guia-icon">
+                        <img src="images/icon-autoconhecimento.png" alt="Dicas de Carreira">
+                    </div>
+                    <h3>Dicas de Carreira</h3>
+                    <p>Conselhos práticos para jovens que estão iniciando sua jornada profissional.</p>
+                    <button class="btn btn-primary" onclick="mostrarGuia('dicas')">Ver Guia</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conteúdo dos Guias -->
+    <section class="guia-content-section" style="display: none;">
+        <div class="container">
+            <div class="guia-content">
+                <button class="btn-voltar" onclick="voltarGuias()">← Voltar aos Guias</button>
+                <div id="guia-content">
+                    <!-- Conteúdo será carregado via JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ferramentas Úteis -->
+    <section class="ferramentas-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ferramentas Úteis</h2>
+                <p>Recursos práticos para sua orientação profissional</p>
+            </div>
+            
+            <div class="ferramentas-grid">
+                <div class="ferramenta-card">
+                    <h3>Calculadora de Compatibilidade</h3>
+                    <p>Compare seu perfil com diferentes carreiras e veja o percentual de compatibilidade.</p>
+                    <button class="btn btn-secondary" onclick="abrirCalculadora()">Usar Calculadora</button>
+                </div>
+                
+                <div class="ferramenta-card">
+                    <h3>Planejador de Carreira</h3>
+                    <p>Crie um plano personalizado com metas e passos para alcançar seus objetivos profissionais.</p>
+                    <button class="btn btn-secondary" onclick="abrirPlanejador()">Criar Plano</button>
+                </div>
+                
+                <div class="ferramenta-card">
+                    <h3>Simulador de Salários</h3>
+                    <p>Veja estimativas salariais para diferentes profissões em várias regiões do Brasil.</p>
+                    <button class="btn btn-secondary" onclick="abrirSimulador()">Simular Salários</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Links Externos -->
+    <section class="links-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Links Úteis</h2>
+                <p>Recursos externos confiáveis para complementar sua pesquisa</p>
+            </div>
+            
+            <div class="links-grid">
+                <div class="link-categoria">
+                    <h3>Educação Superior</h3>
+                    <ul>
+                        <li><a href="https://www.mec.gov.br/" target="_blank">Ministério da Educação (MEC)</a></li>
+                        <li><a href="https://enade.inep.gov.br/" target="_blank">ENADE - Avaliação de Cursos</a></li>
+                        <li><a href="https://sisu.mec.gov.br/" target="_blank">SISU - Sistema de Seleção Unificada</a></li>
+                        <li><a href="https://www.fies.mec.gov.br/" target="_blank">FIES - Financiamento Estudantil</a></li>
+                    </ul>
+                </div>
+                
+                <div class="link-categoria">
+                    <h3>Mercado de Trabalho</h3>
+                    <ul>
+                        <li><a href="https://www.ibge.gov.br/" target="_blank">IBGE - Estatísticas do Trabalho</a></li>
+                        <li><a href="https://www.caged.gov.br/" target="_blank">CAGED - Cadastro Geral de Empregados</a></li>
+                        <li><a href="https://www.linkedin.com/" target="_blank">LinkedIn - Rede Profissional</a></li>
+                        <li><a href="https://www.glassdoor.com.br/" target="_blank">Glassdoor - Salários e Empresas</a></li>
+                    </ul>
+                </div>
+                
+                <div class="link-categoria">
+                    <h3>Desenvolvimento Profissional</h3>
+                    <ul>
+                        <li><a href="https://www.coursera.org/" target="_blank">Coursera - Cursos Online</a></li>
+                        <li><a href="https://www.udemy.com/" target="_blank">Udemy - Capacitação Profissional</a></li>
+                        <li><a href="https://www.senai.br/" target="_blank">SENAI - Cursos Técnicos</a></li>
+                        <li><a href="https://www.sebrae.com.br/" target="_blank">SEBRAE - Empreendedorismo</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-recursos">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Pronto para descobrir sua vocação?</h2>
+                <p>Use todos esses recursos junto com nosso teste vocacional para fazer a melhor escolha profissional.</p>
+                <a href="teste-vocacional.html" class="btn btn-primary btn-large">Fazer Teste Vocacional</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>VocaçãoJovem</h3>
+                    <p>Ajudando jovens a descobrir suas vocações profissionais através da ciência e tecnologia.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Úteis</h4>
+                    <ul>
+                        <li><a href="teste-vocacional.html">Teste Vocacional</a></li>
+                        <li><a href="carreiras.html">Carreiras</a></li>
+                        <li><a href="autoconhecimento.html">Autoconhecimento</a></li>
+                        <li><a href="recursos.html">Recursos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Sobre o Teste</h4>
+                    <ul>
+                        <li><a href="index.html#sobre">Como Funciona</a></li>
+                        <li><a href="index.html#sobre">Base Científica</a></li>
+                        <li><a href="index.html#sobre">Inteligências Múltiplas</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 VocaçãoJovem. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/recursos.js"></script>
+
+    <style>
+        /* Estilos específicos para a página de recursos */
+        .recursos-hero {
+            padding: 120px 0 60px;
+            background: linear-gradient(135deg, #F8FAFC 0%, #E2E8F0 100%);
+            text-align: center;
+        }
+        
+        .recursos-hero h1 {
+            font-size: 2.5rem;
+            color: #1F2937;
+            margin-bottom: 1rem;
+        }
+        
+        .recursos-hero p {
+            font-size: 1.1rem;
+            color: #6B7280;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .guias-section {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .guias-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .guia-card {
+            background: #F8FAFC;
+            padding: 2rem;
+            border-radius: 16px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .guia-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .guia-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1.5rem;
+            background: linear-gradient(135deg, #6366F1, #8B5CF6);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .guia-icon img {
+            width: 40px;
+            height: 40px;
+            filter: brightness(0) invert(1);
+        }
+        
+        .guia-card h3 {
+            color: #1F2937;
+            margin-bottom: 1rem;
+        }
+        
+        .guia-card p {
+            color: #6B7280;
+            margin-bottom: 1.5rem;
+        }
+        
+        .guia-content-section {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .btn-voltar {
+            background: transparent;
+            border: none;
+            color: #6366F1;
+            font-size: 1rem;
+            cursor: pointer;
+            margin-bottom: 2rem;
+            padding: 0.5rem 0;
+            transition: color 0.3s ease;
+        }
+        
+        .btn-voltar:hover {
+            color: #4F46E5;
+        }
+        
+        .guia-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .ferramentas-section {
+            padding: 80px 0;
+            background: #F8FAFC;
+        }
+        
+        .ferramentas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .ferramenta-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .ferramenta-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .ferramenta-card h3 {
+            color: #1F2937;
+            margin-bottom: 1rem;
+        }
+        
+        .ferramenta-card p {
+            color: #6B7280;
+            margin-bottom: 1.5rem;
+        }
+        
+        .links-section {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .link-categoria {
+            background: #F8FAFC;
+            padding: 2rem;
+            border-radius: 16px;
+        }
+        
+        .link-categoria h3 {
+            color: #1F2937;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #6366F1;
+        }
+        
+        .link-categoria ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .link-categoria li {
+            margin-bottom: 0.75rem;
+        }
+        
+        .link-categoria a {
+            color: #6366F1;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            display: flex;
+            align-items: center;
+        }
+        
+        .link-categoria a:hover {
+            color: #4F46E5;
+        }
+        
+        .link-categoria a:before {
+            content: "→";
+            margin-right: 0.5rem;
+            font-weight: bold;
+        }
+        
+        .cta-recursos {
+            background: linear-gradient(135deg, #6366F1, #8B5CF6);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .cta-recursos h2 {
+            color: white;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .cta-recursos p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .recursos-hero h1 {
+                font-size: 2rem;
+            }
+            
+            .guias-grid,
+            .ferramentas-grid,
+            .links-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</body>
+</html>
+
