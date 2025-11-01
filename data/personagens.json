@@ -1,0 +1,192 @@
+{
+  "personagens": [
+    {
+      "id": "ana_silva",
+      "nome": "Ana Silva",
+      "tipo": "romance_feminino",
+      "descricao": "Professora de Literatura na mesma escola. Inteligente, sensível e apaixonada por poesia.",
+      "personalidade": "Introvertida, criativa, empática",
+      "interesses": ["literatura", "arte", "café", "música clássica"],
+      "local": "escola",
+      "sprite": "ana.png",
+      "dialogos_iniciais": [
+        "Olá! Você é a nova professora de doutorado, certo? Bem-vinda!",
+        "Estava lendo este livro de poemas. Você gosta de poesia?",
+        "A sala dos professores fica lotada no intervalo. Prefiro a biblioteca."
+      ],
+      "eventos_especiais": [
+        {
+          "nivel_relacionamento": 30,
+          "titulo": "Café Literário",
+          "descricao": "Ana te convida para um café em uma livraria charmosa."
+        },
+        {
+          "nivel_relacionamento": 60,
+          "titulo": "Noite de Poesia",
+          "descricao": "Ana te convida para um sarau de poesia que ela organiza."
+        },
+        {
+          "nivel_relacionamento": 80,
+          "titulo": "Confissão",
+          "descricao": "Ana revela seus sentimentos por você."
+        }
+      ]
+    },
+    {
+      "id": "rafael_costa",
+      "nome": "Rafael Costa",
+      "tipo": "romance_masculino",
+      "descricao": "Colega de doutorado. Carismático, inteligente e sempre disposto a ajudar.",
+      "personalidade": "Extrovertido, otimista, dedicado",
+      "interesses": ["pesquisa", "cinema", "corrida", "tecnologia"],
+      "local": "universidade",
+      "sprite": "rafael.png",
+      "dialogos_iniciais": [
+        "E aí! Você também está no programa de doutorado? Que legal!",
+        "Vamos formar um grupo de estudos? Sozinho é muito difícil.",
+        "Conhece aquela cafeteria perto da biblioteca? Melhor café da cidade!"
+      ],
+      "eventos_especiais": [
+        {
+          "nivel_relacionamento": 30,
+          "titulo": "Sessão de Cinema",
+          "descricao": "Rafael te convida para assistir um filme que tem tudo a ver com sua pesquisa."
+        },
+        {
+          "nivel_relacionamento": 60,
+          "titulo": "Corrida no Parque",
+          "descricao": "Rafael sugere uma corrida matinal para aliviar o estresse."
+        },
+        {
+          "nivel_relacionamento": 80,
+          "titulo": "Declaração",
+          "descricao": "Rafael confessa que você é especial para ele."
+        }
+      ]
+    },
+    {
+      "id": "marina_oliveira",
+      "nome": "Marina Oliveira",
+      "tipo": "romance_feminino",
+      "descricao": "Bibliotecária da universidade. Organizada, culta e com um sorriso encantador.",
+      "personalidade": "Calma, observadora, intelectual",
+      "interesses": ["livros", "história", "chá", "jardinagem"],
+      "local": "universidade",
+      "sprite": "marina.png",
+      "dialogos_iniciais": [
+        "Precisa de ajuda para encontrar alguma referência?",
+        "Adoro ver pessoas dedicadas aos estudos. É inspirador.",
+        "Este canto da biblioteca é o mais silencioso. Meu favorito."
+      ],
+      "eventos_especiais": [
+        {
+          "nivel_relacionamento": 30,
+          "titulo": "Tour pela Biblioteca",
+          "descricao": "Marina te mostra os tesouros escondidos da biblioteca."
+        },
+        {
+          "nivel_relacionamento": 60,
+          "titulo": "Chá da Tarde",
+          "descricao": "Marina te convida para um chá em sua casa com vista para o jardim."
+        },
+        {
+          "nivel_relacionamento": 80,
+          "titulo": "Entre Livros",
+          "descricao": "Marina revela seus sentimentos em meio às estantes."
+        }
+      ]
+    },
+    {
+      "id": "lucas_mendes",
+      "nome": "Lucas Mendes",
+      "tipo": "romance_masculino",
+      "descricao": "Professor de Educação Física na escola. Atlético, divertido e motivador.",
+      "personalidade": "Energético, positivo, espontâneo",
+      "interesses": ["esportes", "natureza", "música pop", "viagens"],
+      "local": "escola",
+      "sprite": "lucas.png",
+      "dialogos_iniciais": [
+        "Opa! Você parece estressada. Já pensou em fazer algum exercício?",
+        "A quadra está livre depois das aulas. Vamos jogar vôlei?",
+        "Energia positiva é tudo! Como posso te ajudar hoje?"
+      ],
+      "eventos_especiais": [
+        {
+          "nivel_relacionamento": 30,
+          "titulo": "Aula de Yoga",
+          "descricao": "Lucas te ensina yoga para relaxar do estresse acadêmico."
+        },
+        {
+          "nivel_relacionamento": 60,
+          "titulo": "Trilha na Montanha",
+          "descricao": "Lucas te convida para uma trilha no fim de semana."
+        },
+        {
+          "nivel_relacionamento": 80,
+          "titulo": "Coração Acelerado",
+          "descricao": "Lucas confessa que você faz o coração dele bater mais forte."
+        }
+      ]
+    },
+    {
+      "id": "julia_santos",
+      "nome": "Júlia Santos",
+      "tipo": "amizade",
+      "descricao": "Sua melhor amiga desde a graduação. Sempre presente e confiável.",
+      "personalidade": "Leal, engraçada, protetora",
+      "interesses": ["festas", "séries", "comida", "fofoca"],
+      "local": "geral",
+      "sprite": "julia.png",
+      "dialogos_iniciais": [
+        "Amiga! Como está a vida de doutoranda e professora?",
+        "Precisamos marcar um happy hour urgente!",
+        "Conta tudo! Alguma novidade interessante?"
+      ]
+    },
+    {
+      "id": "prof_cardoso",
+      "nome": "Prof. Dr. Cardoso",
+      "tipo": "mentor",
+      "descricao": "Seu orientador de doutorado. Exigente mas justo, com vasta experiência.",
+      "personalidade": "Sério, experiente, desafiador",
+      "interesses": ["pesquisa", "publicações", "congressos"],
+      "local": "universidade",
+      "sprite": "cardoso.png",
+      "dialogos_iniciais": [
+        "Como está o andamento da sua pesquisa?",
+        "Lembre-se: qualidade é mais importante que quantidade.",
+        "Vi um artigo interessante que pode ajudar sua tese."
+      ]
+    },
+    {
+      "id": "camila_aluna",
+      "nome": "Camila",
+      "tipo": "aluna",
+      "descricao": "Aluna dedicada do 2º ano. Sempre faz perguntas inteligentes.",
+      "personalidade": "Curiosa, estudiosa, tímida",
+      "interesses": ["estudos", "ciências", "leitura"],
+      "local": "escola",
+      "sprite": "camila.png",
+      "dialogos_iniciais": [
+        "Professora, posso tirar uma dúvida?",
+        "Adorei sua aula de hoje!",
+        "Você pode me indicar um livro sobre esse assunto?"
+      ]
+    },
+    {
+      "id": "pedro_aluno",
+      "nome": "Pedro",
+      "tipo": "aluno",
+      "descricao": "Aluno problemático mas inteligente. Precisa de atenção especial.",
+      "personalidade": "Rebelde, inteligente, incompreendido",
+      "interesses": ["música", "arte", "jogos"],
+      "local": "escola",
+      "sprite": "pedro.png",
+      "dialogos_iniciais": [
+        "Essa matéria é chata...",
+        "Por que eu preciso aprender isso?",
+        "Você é diferente dos outros professores..."
+      ]
+    }
+  ]
+}

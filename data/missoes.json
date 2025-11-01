@@ -1,0 +1,391 @@
+{
+  "missoes_doutorado": [
+    {
+      "id": "revisao_literatura",
+      "titulo": "Revisão de Literatura",
+      "descricao": "Ler e fichear 10 artigos científicos para sua tese.",
+      "tipo": "doutorado",
+      "dificuldade": "fácil",
+      "tempo_turnos": 2,
+      "requisitos": {
+        "energia": 20,
+        "conhecimento_minimo": 0
+      },
+      "recompensas": {
+        "conhecimento": 15,
+        "dinheiro": 0,
+        "progresso_tese": 5
+      },
+      "disponivel_semana": 1
+    },
+    {
+      "id": "escrever_capitulo1",
+      "titulo": "Escrever Capítulo 1",
+      "descricao": "Redigir o primeiro capítulo da sua tese de doutorado.",
+      "tipo": "doutorado",
+      "dificuldade": "médio",
+      "tempo_turnos": 3,
+      "requisitos": {
+        "energia": 30,
+        "conhecimento_minimo": 20
+      },
+      "recompensas": {
+        "conhecimento": 20,
+        "dinheiro": 0,
+        "progresso_tese": 15
+      },
+      "disponivel_semana": 3
+    },
+    {
+      "id": "congresso_nacional",
+      "titulo": "Apresentar no Congresso",
+      "descricao": "Apresentar sua pesquisa em um congresso nacional.",
+      "tipo": "doutorado",
+      "dificuldade": "difícil",
+      "tempo_turnos": 4,
+      "requisitos": {
+        "energia": 40,
+        "conhecimento_minimo": 40
+      },
+      "recompensas": {
+        "conhecimento": 30,
+        "dinheiro": -500,
+        "progresso_tese": 10,
+        "prestigio": 20
+      },
+      "disponivel_semana": 8
+    },
+    {
+      "id": "publicar_artigo",
+      "titulo": "Publicar Artigo Científico",
+      "descricao": "Escrever e submeter um artigo para revista científica.",
+      "tipo": "doutorado",
+      "dificuldade": "difícil",
+      "tempo_turnos": 5,
+      "requisitos": {
+        "energia": 50,
+        "conhecimento_minimo": 50
+      },
+      "recompensas": {
+        "conhecimento": 35,
+        "dinheiro": 0,
+        "progresso_tese": 20,
+        "prestigio": 30
+      },
+      "disponivel_semana": 12
+    },
+    {
+      "id": "qualificacao",
+      "titulo": "Defesa de Qualificação",
+      "descricao": "Defender sua qualificação perante a banca examinadora.",
+      "tipo": "doutorado",
+      "dificuldade": "muito_difícil",
+      "tempo_turnos": 6,
+      "requisitos": {
+        "energia": 60,
+        "conhecimento_minimo": 70,
+        "progresso_tese_minimo": 50
+      },
+      "recompensas": {
+        "conhecimento": 40,
+        "dinheiro": 0,
+        "progresso_tese": 25,
+        "prestigio": 40
+      },
+      "disponivel_semana": 20
+    },
+    {
+      "id": "orientar_ic",
+      "titulo": "Orientar Iniciação Científica",
+      "descricao": "Orientar um aluno de iniciação científica em sua pesquisa.",
+      "tipo": "doutorado",
+      "dificuldade": "médio",
+      "tempo_turnos": 2,
+      "requisitos": {
+        "energia": 25,
+        "conhecimento_minimo": 30
+      },
+      "recompensas": {
+        "conhecimento": 10,
+        "dinheiro": 200,
+        "prestigio": 10
+      },
+      "disponivel_semana": 6
+    },
+    {
+      "id": "coleta_dados",
+      "titulo": "Coleta de Dados",
+      "descricao": "Realizar coleta de dados para sua pesquisa de campo.",
+      "tipo": "doutorado",
+      "dificuldade": "médio",
+      "tempo_turnos": 3,
+      "requisitos": {
+        "energia": 35,
+        "conhecimento_minimo": 25
+      },
+      "recompensas": {
+        "conhecimento": 15,
+        "dinheiro": 0,
+        "progresso_tese": 15
+      },
+      "disponivel_semana": 10
+    },
+    {
+      "id": "analise_dados",
+      "titulo": "Análise de Dados",
+      "descricao": "Analisar os dados coletados usando métodos estatísticos.",
+      "tipo": "doutorado",
+      "dificuldade": "difícil",
+      "tempo_turnos": 4,
+      "requisitos": {
+        "energia": 45,
+        "conhecimento_minimo": 45
+      },
+      "recompensas": {
+        "conhecimento": 25,
+        "dinheiro": 0,
+        "progresso_tese": 20
+      },
+      "disponivel_semana": 14
+    }
+  ],
+  "missoes_ensino": [
+    {
+      "id": "preparar_aula",
+      "titulo": "Preparar Aula",
+      "descricao": "Preparar material didático e plano de aula para a semana.",
+      "tipo": "ensino",
+      "dificuldade": "fácil",
+      "tempo_turnos": 1,
+      "requisitos": {
+        "energia": 15,
+        "conhecimento_minimo": 10
+      },
+      "recompensas": {
+        "conhecimento": 5,
+        "dinheiro": 0,
+        "satisfacao_alunos": 10
+      },
+      "recorrente": true
+    },
+    {
+      "id": "dar_aula",
+      "titulo": "Ministrar Aulas",
+      "descricao": "Dar suas aulas regulares na escola.",
+      "tipo": "ensino",
+      "dificuldade": "fácil",
+      "tempo_turnos": 2,
+      "requisitos": {
+        "energia": 20,
+        "conhecimento_minimo": 15
+      },
+      "recompensas": {
+        "conhecimento": 5,
+        "dinheiro": 300,
+        "satisfacao_alunos": 15
+      },
+      "recorrente": true
+    },
+    {
+      "id": "corrigir_provas",
+      "titulo": "Corrigir Provas",
+      "descricao": "Corrigir as provas e trabalhos dos alunos.",
+      "tipo": "ensino",
+      "dificuldade": "médio",
+      "tempo_turnos": 2,
+      "requisitos": {
+        "energia": 25,
+        "conhecimento_minimo": 10
+      },
+      "recompensas": {
+        "conhecimento": 3,
+        "dinheiro": 0,
+        "satisfacao_alunos": 20
+      },
+      "recorrente": true
+    },
+    {
+      "id": "reuniao_pedagogica",
+      "titulo": "Reunião Pedagógica",
+      "descricao": "Participar da reunião pedagógica mensal da escola.",
+      "tipo": "ensino",
+      "dificuldade": "fácil",
+      "tempo_turnos": 1,
+      "requisitos": {
+        "energia": 15,
+        "conhecimento_minimo": 5
+      },
+      "recompensas": {
+        "conhecimento": 5,
+        "dinheiro": 0,
+        "prestigio": 5
+      },
+      "disponivel_semana": 4
+    },
+    {
+      "id": "atendimento_pais",
+      "titulo": "Atendimento aos Pais",
+      "descricao": "Atender pais de alunos para discutir desempenho escolar.",
+      "tipo": "ensino",
+      "dificuldade": "médio",
+      "tempo_turnos": 2,
+      "requisitos": {
+        "energia": 20,
+        "conhecimento_minimo": 10
+      },
+      "recompensas": {
+        "conhecimento": 5,
+        "dinheiro": 0,
+        "satisfacao_alunos": 15,
+        "prestigio": 10
+      },
+      "disponivel_semana": 6
+    },
+    {
+      "id": "projeto_extensao",
+      "titulo": "Projeto de Extensão",
+      "descricao": "Desenvolver um projeto de extensão com os alunos.",
+      "tipo": "ensino",
+      "dificuldade": "difícil",
+      "tempo_turnos": 4,
+      "requisitos": {
+        "energia": 40,
+        "conhecimento_minimo": 30
+      },
+      "recompensas": {
+        "conhecimento": 20,
+        "dinheiro": 500,
+        "satisfacao_alunos": 30,
+        "prestigio": 25
+      },
+      "disponivel_semana": 10
+    },
+    {
+      "id": "aula_especial",
+      "titulo": "Aula Especial Interativa",
+      "descricao": "Preparar e ministrar uma aula especial com atividades práticas.",
+      "tipo": "ensino",
+      "dificuldade": "médio",
+      "tempo_turnos": 3,
+      "requisitos": {
+        "energia": 30,
+        "conhecimento_minimo": 20
+      },
+      "recompensas": {
+        "conhecimento": 15,
+        "dinheiro": 0,
+        "satisfacao_alunos": 25,
+        "prestigio": 15
+      },
+      "disponivel_semana": 8
+    },
+    {
+      "id": "mentoria_aluno",
+      "titulo": "Mentoria Individual",
+      "descricao": "Dar mentoria especial para um aluno com dificuldades.",
+      "tipo": "ensino",
+      "dificuldade": "médio",
+      "tempo_turnos": 2,
+      "requisitos": {
+        "energia": 25,
+        "conhecimento_minimo": 15
+      },
+      "recompensas": {
+        "conhecimento": 10,
+        "dinheiro": 0,
+        "satisfacao_alunos": 20,
+        "relacionamento_pedro": 15
+      },
+      "disponivel_semana": 5
+    }
+  ],
+  "missoes_sociais": [
+    {
+      "id": "cafe_amigos",
+      "titulo": "Café com Amigos",
+      "descricao": "Relaxar tomando café com seus amigos.",
+      "tipo": "social",
+      "dificuldade": "fácil",
+      "tempo_turnos": 1,
+      "requisitos": {
+        "energia": 10,
+        "dinheiro_minimo": 50
+      },
+      "recompensas": {
+        "energia": 15,
+        "dinheiro": -50,
+        "relacionamento_julia": 10
+      },
+      "recorrente": true
+    },
+    {
+      "id": "cinema",
+      "titulo": "Ir ao Cinema",
+      "descricao": "Assistir um filme para relaxar.",
+      "tipo": "social",
+      "dificuldade": "fácil",
+      "tempo_turnos": 2,
+      "requisitos": {
+        "energia": 10,
+        "dinheiro_minimo": 40
+      },
+      "recompensas": {
+        "energia": 20,
+        "dinheiro": -40
+      },
+      "recorrente": true
+    },
+    {
+      "id": "academia",
+      "titulo": "Treinar na Academia",
+      "descricao": "Fazer exercícios físicos para manter a saúde.",
+      "tipo": "social",
+      "dificuldade": "fácil",
+      "tempo_turnos": 1,
+      "requisitos": {
+        "energia": 15,
+        "dinheiro_minimo": 0
+      },
+      "recompensas": {
+        "energia": 10,
+        "relacionamento_lucas": 5
+      },
+      "recorrente": true
+    },
+    {
+      "id": "biblioteca_estudo",
+      "titulo": "Estudar na Biblioteca",
+      "descricao": "Passar tempo estudando na biblioteca da universidade.",
+      "tipo": "social",
+      "dificuldade": "fácil",
+      "tempo_turnos": 2,
+      "requisitos": {
+        "energia": 20
+      },
+      "recompensas": {
+        "conhecimento": 10,
+        "relacionamento_marina": 5
+      },
+      "recorrente": true
+    },
+    {
+      "id": "happy_hour",
+      "titulo": "Happy Hour",
+      "descricao": "Sair para um happy hour com colegas.",
+      "tipo": "social",
+      "dificuldade": "fácil",
+      "tempo_turnos": 2,
+      "requisitos": {
+        "energia": 15,
+        "dinheiro_minimo": 80
+      },
+      "recompensas": {
+        "energia": 25,
+        "dinheiro": -80,
+        "relacionamento_julia": 15,
+        "relacionamento_rafael": 10
+      },
+      "recorrente": true
+    }
+  ]
+}

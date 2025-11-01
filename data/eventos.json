@@ -1,0 +1,400 @@
+{
+  "eventos_aleatorios": [
+    {
+      "id": "chuva_inesperada",
+      "titulo": "Chuva Inesperada",
+      "descricao": "Começou a chover forte e você esqueceu o guarda-chuva.",
+      "tipo": "neutro",
+      "escolhas": [
+        {
+          "texto": "Correr até o ponto de ônibus",
+          "consequencias": {
+            "energia": -5,
+            "texto_resultado": "Você chegou molhada mas conseguiu pegar o ônibus."
+          }
+        },
+        {
+          "texto": "Esperar a chuva passar",
+          "consequencias": {
+            "energia": -10,
+            "tempo_turnos": 1,
+            "texto_resultado": "Você esperou, mas perdeu tempo precioso."
+          }
+        },
+        {
+          "texto": "Pedir carona para alguém",
+          "consequencias": {
+            "energia": 5,
+            "relacionamento_aleatorio": 10,
+            "texto_resultado": "Um colega te deu carona e vocês conversaram bastante!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "convite_festa",
+      "titulo": "Convite para Festa",
+      "descricao": "Júlia te convida para uma festa no sábado à noite.",
+      "tipo": "social",
+      "escolhas": [
+        {
+          "texto": "Aceitar o convite",
+          "consequencias": {
+            "energia": -20,
+            "dinheiro": -100,
+            "relacionamento_julia": 20,
+            "tempo_turnos": 2,
+            "texto_resultado": "A festa foi incrível! Você conheceu pessoas interessantes."
+          }
+        },
+        {
+          "texto": "Recusar educadamente",
+          "consequencias": {
+            "energia": 10,
+            "conhecimento": 15,
+            "relacionamento_julia": -5,
+            "texto_resultado": "Você ficou em casa estudando. Foi produtivo, mas Júlia ficou chateada."
+          }
+        },
+        {
+          "texto": "Ir só por um pouco",
+          "consequencias": {
+            "energia": -10,
+            "dinheiro": -50,
+            "relacionamento_julia": 10,
+            "tempo_turnos": 1,
+            "texto_resultado": "Você apareceu na festa e saiu cedo. Júlia apreciou o esforço."
+          }
+        }
+      ]
+    },
+    {
+      "id": "problema_orientador",
+      "titulo": "Crítica do Orientador",
+      "descricao": "Prof. Cardoso criticou duramente seu último capítulo.",
+      "tipo": "desafio",
+      "escolhas": [
+        {
+          "texto": "Aceitar as críticas e refazer",
+          "consequencias": {
+            "energia": -30,
+            "conhecimento": 20,
+            "progresso_tese": -10,
+            "relacionamento_prof_cardoso": 15,
+            "texto_resultado": "Foi difícil, mas você aprendeu muito com as correções."
+          }
+        },
+        {
+          "texto": "Argumentar seus pontos",
+          "consequencias": {
+            "energia": -15,
+            "conhecimento": 10,
+            "relacionamento_prof_cardoso": -10,
+            "texto_resultado": "Você defendeu suas ideias, mas o orientador não gostou muito."
+          }
+        },
+        {
+          "texto": "Pedir ajuda de colegas",
+          "consequencias": {
+            "energia": -20,
+            "conhecimento": 15,
+            "relacionamento_rafael": 15,
+            "texto_resultado": "Rafael te ajudou a entender as críticas e melhorar o texto."
+          }
+        }
+      ]
+    },
+    {
+      "id": "aluno_problema",
+      "titulo": "Problema com Aluno",
+      "descricao": "Pedro está causando problemas em sala de aula novamente.",
+      "tipo": "desafio",
+      "escolhas": [
+        {
+          "texto": "Conversar em particular",
+          "consequencias": {
+            "energia": -15,
+            "satisfacao_alunos": 10,
+            "relacionamento_pedro": 20,
+            "texto_resultado": "Pedro se abriu sobre seus problemas. Vocês criaram uma conexão."
+          }
+        },
+        {
+          "texto": "Aplicar punição",
+          "consequencias": {
+            "energia": -5,
+            "satisfacao_alunos": -10,
+            "relacionamento_pedro": -15,
+            "texto_resultado": "Pedro foi punido mas ficou mais rebelde ainda."
+          }
+        },
+        {
+          "texto": "Ignorar o comportamento",
+          "consequencias": {
+            "energia": 0,
+            "satisfacao_alunos": -15,
+            "prestigio": -10,
+            "texto_resultado": "A situação piorou e outros alunos começaram a reclamar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "oportunidade_congresso",
+      "titulo": "Convite para Congresso Internacional",
+      "descricao": "Você foi convidada para apresentar em um congresso internacional!",
+      "tipo": "oportunidade",
+      "escolhas": [
+        {
+          "texto": "Aceitar o convite",
+          "consequencias": {
+            "energia": -40,
+            "dinheiro": -2000,
+            "conhecimento": 40,
+            "prestigio": 50,
+            "progresso_tese": 20,
+            "texto_resultado": "Foi uma experiência incrível! Você fez contatos importantes."
+          }
+        },
+        {
+          "texto": "Recusar por falta de recursos",
+          "consequencias": {
+            "energia": 0,
+            "prestigio": -10,
+            "texto_resultado": "Você perdeu uma grande oportunidade, mas economizou dinheiro."
+          }
+        }
+      ]
+    },
+    {
+      "id": "encontro_biblioteca",
+      "titulo": "Encontro na Biblioteca",
+      "descricao": "Você encontra Marina organizando livros tarde da noite.",
+      "tipo": "romance",
+      "requisitos": {
+        "relacionamento_marina_minimo": 20
+      },
+      "escolhas": [
+        {
+          "texto": "Oferecer ajuda",
+          "consequencias": {
+            "energia": -15,
+            "relacionamento_marina": 15,
+            "tempo_turnos": 1,
+            "texto_resultado": "Vocês trabalharam juntas e conversaram sobre livros favoritos."
+          }
+        },
+        {
+          "texto": "Apenas cumprimentar",
+          "consequencias": {
+            "energia": 0,
+            "relacionamento_marina": 5,
+            "texto_resultado": "Vocês trocaram algumas palavras e sorrisos."
+          }
+        },
+        {
+          "texto": "Convidá-la para um café",
+          "consequencias": {
+            "energia": -10,
+            "dinheiro": -60,
+            "relacionamento_marina": 25,
+            "tempo_turnos": 1,
+            "texto_resultado": "Vocês foram tomar café e a conversa fluiu naturalmente."
+          }
+        }
+      ]
+    },
+    {
+      "id": "corrida_rafael",
+      "titulo": "Corrida Matinal",
+      "descricao": "Rafael te encontra no parque durante sua corrida matinal.",
+      "tipo": "romance",
+      "requisitos": {
+        "relacionamento_rafael_minimo": 20
+      },
+      "escolhas": [
+        {
+          "texto": "Correr junto com ele",
+          "consequencias": {
+            "energia": -20,
+            "relacionamento_rafael": 20,
+            "tempo_turnos": 1,
+            "texto_resultado": "Foi revigorante! Vocês conversaram sobre a vida e os desafios."
+          }
+        },
+        {
+          "texto": "Apenas acenar",
+          "consequencias": {
+            "energia": 0,
+            "relacionamento_rafael": 5,
+            "texto_resultado": "Vocês acenaram um para o outro e seguiram seus caminhos."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sarau_ana",
+      "titulo": "Sarau de Poesia",
+      "descricao": "Ana te convida para um sarau de poesia que ela organiza.",
+      "tipo": "romance",
+      "requisitos": {
+        "relacionamento_ana_minimo": 30
+      },
+      "escolhas": [
+        {
+          "texto": "Aceitar com entusiasmo",
+          "consequencias": {
+            "energia": -15,
+            "relacionamento_ana": 25,
+            "conhecimento": 10,
+            "tempo_turnos": 2,
+            "texto_resultado": "O sarau foi mágico. Ana recitou um poema que parecia ser para você."
+          }
+        },
+        {
+          "texto": "Dizer que está ocupada",
+          "consequencias": {
+            "energia": 0,
+            "relacionamento_ana": -10,
+            "texto_resultado": "Ana ficou visivelmente desapontada."
+          }
+        }
+      ]
+    },
+    {
+      "id": "aula_yoga_lucas",
+      "titulo": "Convite para Yoga",
+      "descricao": "Lucas te convida para uma aula de yoga para aliviar o estresse.",
+      "tipo": "romance",
+      "requisitos": {
+        "relacionamento_lucas_minimo": 25
+      },
+      "escolhas": [
+        {
+          "texto": "Aceitar o convite",
+          "consequencias": {
+            "energia": 20,
+            "relacionamento_lucas": 20,
+            "tempo_turnos": 1,
+            "texto_resultado": "A aula foi relaxante. Lucas foi muito atencioso com você."
+          }
+        },
+        {
+          "texto": "Recusar educadamente",
+          "consequencias": {
+            "energia": 0,
+            "relacionamento_lucas": -5,
+            "texto_resultado": "Lucas entendeu, mas você percebeu um leve desapontamento."
+          }
+        }
+      ]
+    },
+    {
+      "id": "bolsa_cortada",
+      "titulo": "Bolsa em Risco",
+      "descricao": "Há rumores de cortes nas bolsas de doutorado.",
+      "tipo": "desafio",
+      "escolhas": [
+        {
+          "texto": "Procurar emprego extra",
+          "consequencias": {
+            "energia": -30,
+            "dinheiro": 800,
+            "progresso_tese": -10,
+            "texto_resultado": "Você conseguiu um trabalho extra, mas tem menos tempo para a tese."
+          }
+        },
+        {
+          "texto": "Focar na tese para terminar logo",
+          "consequencias": {
+            "energia": -40,
+            "conhecimento": 25,
+            "progresso_tese": 20,
+            "texto_resultado": "Você intensificou os estudos para terminar antes dos cortes."
+          }
+        },
+        {
+          "texto": "Participar de protestos",
+          "consequencias": {
+            "energia": -25,
+            "prestigio": 15,
+            "relacionamento_rafael": 15,
+            "texto_resultado": "Você se uniu aos colegas na luta pelos direitos."
+          }
+        }
+      ]
+    },
+    {
+      "id": "reconhecimento_escola",
+      "titulo": "Reconhecimento na Escola",
+      "descricao": "A diretora elogia publicamente seu trabalho com os alunos.",
+      "tipo": "positivo",
+      "escolhas": [
+        {
+          "texto": "Agradecer humildemente",
+          "consequencias": {
+            "energia": 10,
+            "prestigio": 20,
+            "satisfacao_alunos": 15,
+            "texto_resultado": "Todos ficaram impressionados com sua humildade."
+          }
+        },
+        {
+          "texto": "Compartilhar o mérito com colegas",
+          "consequencias": {
+            "energia": 10,
+            "prestigio": 15,
+            "relacionamento_ana": 15,
+            "relacionamento_lucas": 15,
+            "texto_resultado": "Seus colegas apreciaram o gesto e a equipe ficou mais unida."
+          }
+        }
+      ]
+    }
+  ],
+  "eventos_especiais": [
+    {
+      "id": "defesa_tese",
+      "titulo": "Defesa de Tese",
+      "descricao": "O grande dia chegou! Você vai defender sua tese de doutorado.",
+      "tipo": "marco",
+      "requisitos": {
+        "progresso_tese_minimo": 100,
+        "conhecimento_minimo": 80
+      },
+      "escolhas": [
+        {
+          "texto": "Defender com confiança",
+          "consequencias": {
+            "energia": -50,
+            "prestigio": 100,
+            "titulo_doutora": true,
+            "texto_resultado": "Parabéns, Doutora! Sua defesa foi brilhante!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "formatura_turma",
+      "titulo": "Formatura dos Alunos",
+      "descricao": "Seus alunos estão se formando e você foi convidada para a cerimônia.",
+      "tipo": "marco",
+      "requisitos": {
+        "satisfacao_alunos_minimo": 60
+      },
+      "escolhas": [
+        {
+          "texto": "Participar da cerimônia",
+          "consequencias": {
+            "energia": -20,
+            "prestigio": 30,
+            "satisfacao_alunos": 30,
+            "relacionamento_camila": 20,
+            "relacionamento_pedro": 20,
+            "texto_resultado": "Foi emocionante ver seus alunos conquistando seus sonhos!"
+          }
+        }
+      ]
+    }
+  ]
+}
